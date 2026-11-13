@@ -132,9 +132,19 @@ const portfolioData = {
   ],
   experiencias_profissionais: [
     {
+      cargo: 'Desenvolvedor / QA e Gestão de Protótipos (Atual +)',
+      empresa: 'Atual Sistemas',
+      periodo: 'nov de 2025 - o momento',
+      duracao: 'Atual',
+      local: 'São Gabriel da Palha, Espírito Santo, Brasil',
+      competencias: 'ERP Web, Testes de Sistema, Gestão, Prototipação',
+      descricao:
+        'Atuação no desenvolvimento do Atual +, o ERP web da empresa. Responsável por testes do sistema, gestão e criação de protótipos para evolução contínua dos módulos do ERP.',
+    },
+    {
       cargo: 'Desenvolvedor de software',
       empresa: 'RG System Tecnologia em Software',
-      periodo: 'jul de 2022 - o momento',
+      periodo: 'jul de 2022 - set de 2025',
       duracao: '3 anos e 2 meses',
       local: 'São Gabriel da Palha, Espírito Santo, Brasil',
       competencias: 'Inteligência de negócios (BI), Relatórios e análises, C#, DevExpress',

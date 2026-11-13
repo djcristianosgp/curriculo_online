@@ -4,10 +4,12 @@ import Section from './components/Section';
 import PortfolioGrid from './components/PortfolioGrid';
 import ExperienceList from './components/ExperienceList';
 import ProjectPreviewModal from './components/ProjectPreviewModal';
+import TimelineView from './components/TimelineView';
 import portfolioData from './data/portfolioData';
 
 function App() {
   const [previewItem, setPreviewItem] = useState(null);
+  const [activeView, setActiveView] = useState('curriculo');
   const {
     conhecimentos,
     cursos_extras: cursosExtras,
@@ -39,11 +41,59 @@ function App() {
     };
   }, [previewItem]);
 
+  const handlePrintPdf = () => {
+    if (activeView !== 'curriculo') {
+      setActiveView('curriculo');
+      setTimeout(() => {
+        window.print();
+      }, 120);
+      return;
+    }
+    window.print();
+  };
+
   return (
     <>
       <main className="page-shell">
         <div className="portfolio-shell container-bg">
+        <nav className="top-nav no-print" aria-label="Navegação do currículo">
+          <div className="top-nav-tabs" role="tablist" aria-label="Visualizações">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeView === 'curriculo'}
+              className={`nav-tab ${activeView === 'curriculo' ? 'is-active' : ''}`}
+              onClick={() => setActiveView('curriculo')}
+            >
+              Currículo Completo
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeView === 'trajetoria'}
+              className={`nav-tab ${activeView === 'trajetoria' ? 'is-active' : ''}`}
+              onClick={() => setActiveView('trajetoria')}
+            >
+              Trajetória Animada
+            </button>
+          </div>
+
+          <button type="button" className="pdf-button" onClick={handlePrintPdf}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Salvar em PDF
+          </button>
+        </nav>
+
         <Hero data={portfolioData} />
+
+        {activeView === 'trajetoria' ? (
+          <TimelineView experiencias={experiencias} formacao={formacao} />
+        ) : (
+          <>
 
         {sobre ? (
           <Section title="Sobre Mim" delay={80}>
@@ -94,6 +144,8 @@ function App() {
         ) : null}
 
         {experiencias.length ? <ExperienceList items={experiencias} delay={440} /> : null}
+          </>
+        )}
         </div>
       </main>
 
