@@ -23,6 +23,12 @@ function Hero({ data }) {
       </div>
 
       <p className="subtitle">{data.localizacao}</p>
+
+      <div className="hero-highlights" aria-label="Destaques profissionais">
+        <span className="hero-pill">+15 anos em ERP &amp; Tecnologia</span>
+        <span className="hero-pill">Full Stack .NET &amp; React</span>
+        <span className="hero-pill">QA, Produto &amp; Prototipação</span>
+      </div>
     </header>
   );
 }
