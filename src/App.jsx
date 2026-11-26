@@ -9,20 +9,52 @@ import portfolioData from './data/portfolioData';
 
 const SKILL_GROUPS = [
   {
-    label: 'Backend & .NET',
-    items: ['C#', '.NET (Framework, .NET 6+)', 'ASP.NET MVC', 'Windows Forms', '.NET MAUI', 'DevExpress', 'APIs REST', 'Integração com APIs externas', 'Desenvolvimento de Sistemas Desktop'],
+    label: 'Backend, .NET & Sistemas',
+    items: [
+      'C#',
+      '.NET (Framework, .NET 6+)',
+      'ASP.NET MVC',
+      'Windows Forms',
+      '.NET MAUI',
+      'DevExpress',
+      'C++20',
+      'Node.js / Serverless (Vercel)',
+      'APIs REST',
+      'Integração com APIs externas',
+      'Desenvolvimento de Sistemas Desktop',
+    ],
   },
   {
     label: 'Frontend & Web',
-    items: ['React', 'JavaScript', 'HTML', 'CSS', 'Desenvolvimento Web Full Stack'],
+    items: ['React', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Vite', 'HTML', 'CSS', 'Desenvolvimento Web Full Stack'],
   },
   {
     label: 'Banco de Dados & Infra',
-    items: ['SQL Server', 'PostgreSQL', 'Firebird', 'Modelagem de Banco de Dados', 'Git', 'Docker (básico/intermediário)', 'Arquitetura de Software (boas práticas)'],
+    items: [
+      'SQL Server',
+      'PostgreSQL',
+      'Supabase (RLS & RPCs)',
+      'SQLite (WAL / FTS5)',
+      'Firebird',
+      'Modelagem de Banco de Dados',
+      'Git',
+      'CI/CD (GitHub Actions)',
+      'Docker (básico/intermediário)',
+      'Arquitetura de Software (boas práticas)',
+    ],
   },
   {
     label: 'QA, Automação & IA',
-    items: ['Automação com Selenium', 'Copilot', 'Claude', 'Antigravity (ferramentas de IA)'],
+    items: [
+      'Vitest',
+      'Playwright (E2E)',
+      'Automação com Selenium',
+      'MCP (Model Context Protocol)',
+      'Engenharia de Agentes de IA',
+      'Copilot',
+      'Claude',
+      'Antigravity (ferramentas de IA)',
+    ],
   },
 ];
 
